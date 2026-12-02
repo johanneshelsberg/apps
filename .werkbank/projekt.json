@@ -1,0 +1,9 @@
+{
+  "name": "apps",
+  "art": "webseite",
+  "zweige": { "haupt": "main" },
+  "pruefung": "Prüfen",
+  "nachweise": [],
+  "merge": "merge-commit",
+  "roadmap": "README.md"
+}
